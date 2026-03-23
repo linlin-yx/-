@@ -1,0 +1,2 @@
+/usr/bin/ar qc libback_infra.a  CMakeFiles/back_infra.dir/src/infra/back_rt_stats.cpp.o CMakeFiles/back_infra.dir/src/infra/biz_log_policy.cpp.o CMakeFiles/back_infra.dir/src/infra/frag_reassembler.cpp.o
+/usr/bin/ranlib libback_infra.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libback_protocol.a  CMakeFiles/back_protocol.dir/src/protocol/protocol_codec.cpp.o
+/usr/bin/ranlib libback_protocol.a

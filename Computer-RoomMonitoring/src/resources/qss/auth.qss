@@ -1,0 +1,112 @@
+/* auth.qss  登录/注册通用样式 */
+
+QWidget#LoginWidget,
+QWidget#RegisterWidget {
+    background-color: #020617;      /* 整体深色背景 */
+    color: #e5e7eb;
+    font-family: "Microsoft YaHei";
+    font-size: 10pt;
+}
+
+
+/* 标题 */
+QLabel#authTitle {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #e5e7eb;
+}
+
+QLabel#authSubTitle {
+    font-size: 9pt;
+    color: #9ca3af;
+}
+
+/* 表单标签 */
+QLabel.authLabel {
+    color: #cbd5f5;
+}
+
+/* 输入框 */
+QLineEdit {
+    background-color: #020617;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    padding: 4px 8px;
+    color: #e5e7eb;
+    selection-background-color: #2563eb;
+}
+
+QLineEdit:focus {
+    border: 1px solid #60a5fa;
+}
+
+/* 验证码图片 Label（VerifyCodeLabel 继承自 QLabel） */
+VerifyCodeLabel {
+    border-radius: 6px;
+    border: 1px solid #334155;
+}
+
+/* 下方提示文本 */
+QLabel#hintLabel {
+    color: #f97373;
+    font-size: 9pt;
+}
+
+/* 按钮 */
+QPushButton {
+    min-height: 32px;
+    padding: 4px 14px;
+    border-radius: 6px;
+    background-color: #1d4ed8;
+    color: #e5e7eb;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #2563eb;
+}
+
+QPushButton:pressed {
+    background-color: #1e40af;
+}
+
+/* 取消按钮弱化 */
+QPushButton#cancelButton {
+    background-color: transparent;
+    border: 1px solid #4b5563;
+}
+
+QPushButton#cancelButton:hover {
+    background-color: #111827;
+}
+
+/* 底部时间标签 */
+QLabel#timeLabel {
+    color: #9ca3af;
+    font-size: 9pt;
+}
+
+/* 注册界面的提示文字 */
+QLabel#registerHint {
+    color: #9ca3af;
+    font-size: 9pt;
+}
+
+/* 错误提示 */
+QLabel#errorLabel {
+    color: #f97373;
+    font-size: 9pt;
+}
+
+QLabel#qt_msgbox_label {
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* 提示内容字体：红色 */
+QLabel#qt_msgbox_text {
+    color: red;
+    font-size: 14px;
+}
+

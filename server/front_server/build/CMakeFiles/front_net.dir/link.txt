@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfront_net.a  CMakeFiles/front_net.dir/src/net/net_util.cpp.o CMakeFiles/front_net.dir/src/net/socket.cpp.o CMakeFiles/front_net.dir/src/net/tcp_listener.cpp.o CMakeFiles/front_net.dir/src/net/tcp_connection.cpp.o
+/usr/bin/ranlib libfront_net.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libback_ipc.a  CMakeFiles/back_ipc.dir/src/ipc/sysv_shm.cpp.o CMakeFiles/back_ipc.dir/src/ipc/sysv_sem.cpp.o CMakeFiles/back_ipc.dir/src/ipc/sysv_msg_queue.cpp.o CMakeFiles/back_ipc.dir/src/ipc/slot_pool.cpp.o CMakeFiles/back_ipc.dir/src/ipc/ipc_server.cpp.o
+/usr/bin/ranlib libback_ipc.a

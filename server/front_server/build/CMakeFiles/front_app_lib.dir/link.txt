@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfront_app_lib.a  CMakeFiles/front_app_lib.dir/src/app/front_app.cpp.o
+/usr/bin/ranlib libfront_app_lib.a

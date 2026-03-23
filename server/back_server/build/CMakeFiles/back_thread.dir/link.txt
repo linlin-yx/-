@@ -1,0 +1,2 @@
+/usr/bin/ar qc libback_thread.a  CMakeFiles/back_thread.dir/src/thread/thread_pool.cpp.o
+/usr/bin/ranlib libback_thread.a

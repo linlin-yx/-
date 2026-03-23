@@ -1,0 +1,1 @@
+/usr/bin/c++      CMakeFiles/front_server.out.dir/src/main.cpp.o  -o front_server.out libfront_app_lib.a libfront_io.a libfront_core.a libfront_thread.a libfront_net.a libfront_ipc.a libfront_protocol.a libfront_infra.a -pthread 

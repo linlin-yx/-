@@ -1,0 +1,30 @@
+#IncludeRegexLine: ^[ 	]*#[ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/thread/thread_pool.h
+condition_variable
+-
+functional
+-
+mutex
+-
+queue
+-
+thread
+-
+vector
+-
+
+/root/projects/back_server/src/thread/thread_pool.cpp
+thread/thread_pool.h
+/root/projects/back_server/src/thread/thread/thread_pool.h
+cstdio
+-
+exception
+-
+

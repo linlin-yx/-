@@ -1,0 +1,38 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/item1.png</file>
+        <file>image/item2.png</file>
+        <file>image/item3.png</file>
+        <file>qss/settingsdialog.qss</file>
+        <file>qss/maindashboard.qss</file>
+        <file>image/background.png</file>
+        <file>image/icon_settings.png</file>
+        <file>image/icon_video_list.png</file>
+        <file>image/icon_multi_channel.png</file>
+        <file>image/icon_single_channel.png</file>
+        <file>image/功能.png</file>
+        <file>image/视频.png</file>
+        <file>qss/auth.qss</file>
+        <file>image/灯光.png</file>
+        <file>image/空调.png</file>
+        <file>qss/playbackwindow.qss</file>
+        <file>image/播放-视频.png</file>
+        <file>image/系统管理员.png</file>
+        <file>qss/downloaddialog.qss</file>
+        <file>image/灯光1.png</file>
+        <file>image/光照.png</file>
+        <file>image/光照2.png</file>
+        <file>image/光照3.png</file>
+        <file>image/空调 1.png</file>
+        <file>image/湿度.png</file>
+        <file>image/湿度2.png</file>
+        <file>image/湿度3.png</file>
+        <file>image/温度.png</file>
+        <file>image/温度2.png</file>
+        <file>image/温度3.png</file>
+        <file>image/欢迎使用.png</file>
+        <file>image/welcome (1).png</file>
+        <file>image/机房.png</file>
+        <file>image/监控.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfront_ipc.a  CMakeFiles/front_ipc.dir/src/ipc/sysv_shm.cpp.o CMakeFiles/front_ipc.dir/src/ipc/sysv_sem.cpp.o CMakeFiles/front_ipc.dir/src/ipc/sysv_msg_queue.cpp.o CMakeFiles/front_ipc.dir/src/ipc/slot_pool.cpp.o CMakeFiles/front_ipc.dir/src/ipc/ipc_client.cpp.o
+/usr/bin/ranlib libfront_ipc.a

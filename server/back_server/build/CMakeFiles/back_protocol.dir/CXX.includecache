@@ -1,0 +1,32 @@
+#IncludeRegexLine: ^[ 	]*#[ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/protocol/protocol_codec.h
+protocol_shared.h
+../include/protocol/protocol_shared.h
+
+../include/protocol/protocol_shared.h
+cstdint
+-
+cstring
+-
+string
+-
+vector
+-
+
+/root/projects/back_server/src/protocol/protocol_codec.cpp
+protocol/protocol_codec.h
+/root/projects/back_server/src/protocol/protocol/protocol_codec.h
+arpa/inet.h
+-
+algorithm
+-
+cstring
+-
+

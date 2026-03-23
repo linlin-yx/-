@@ -1,0 +1,1 @@
+/usr/bin/c++      CMakeFiles/back_server.out.dir/src/main.cpp.o  -o back_server.out libback_app_lib.a libback_infra.a libback_biz.a libback_db.a libback_thread.a libback_ipc.a libback_protocol.a -lmysqlclient -pthread 

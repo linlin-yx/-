@@ -1,0 +1,40 @@
+/* 对话框整体背景和字体 */
+QDialog#DownloadDialog {
+    background-color: #ffffff;
+    color: #222222;
+    font-size: 13px;
+}
+
+/* 标签 */
+QLabel {
+    color: #222222;
+}
+
+/* 输入框 */
+QLineEdit {
+    border: 1px solid #d0d7ec;
+    border-radius: 4px;
+    padding: 3px 6px;
+    background-color: #f9fafc;
+}
+
+/* 按钮 */
+QPushButton {
+    background-color: #2f80ed;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 12px;
+}
+QPushButton:hover {
+    background-color: #3b8ff8;
+}
+QPushButton:pressed {
+    background-color: #2568c7;
+}
+
+/* 保存路径预览（如果你给它设置了 objectName=PreviewLabel） */
+QLabel#PreviewLabel {
+    color: #555555;
+    font-size: 12px;
+}

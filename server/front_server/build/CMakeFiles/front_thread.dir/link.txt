@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfront_thread.a  CMakeFiles/front_thread.dir/src/thread/thread_pool.cpp.o
+/usr/bin/ranlib libfront_thread.a

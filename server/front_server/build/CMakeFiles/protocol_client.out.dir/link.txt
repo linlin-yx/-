@@ -1,0 +1,1 @@
+/usr/bin/c++      CMakeFiles/protocol_client.out.dir/tests/protocol_client.cpp.o  -o protocol_client.out libfront_protocol.a -pthread 

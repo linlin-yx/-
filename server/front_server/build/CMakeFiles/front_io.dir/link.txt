@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfront_io.a  CMakeFiles/front_io.dir/src/io/epoll_poller.cpp.o CMakeFiles/front_io.dir/src/io/event_loop.cpp.o
+/usr/bin/ranlib libfront_io.a

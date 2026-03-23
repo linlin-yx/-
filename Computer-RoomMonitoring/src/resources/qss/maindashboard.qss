@@ -1,0 +1,85 @@
+/* maindashboard.qss  主界面样式 */
+
+MainDashboardWidget, QWidget#MainDashboardWidget {
+    color: #e5e7eb;
+    font-family: "Microsoft YaHei";
+    font-size: 10pt;
+}
+
+
+/* 顶部标题栏（中间列上部分） */
+QFrame#centerTitleBar {
+    font-size: 10pt;
+
+}
+
+
+
+/* 视频四通道小窗口 */
+QFrame#videoChannel1,
+QFrame#videoChannel2,
+QFrame#videoChannel3,
+QFrame#videoChannel4 {
+    border-radius: 4px;
+    border: 1px solid #334155;
+    background: transparent;
+}
+
+/* 右侧三块：设备列表 / 告警信息 / 报警统计饼图 */
+
+/*QFrame#rightTopDevicePanel {
+border-image: url(":/image/功能.png") 12 12 12 12 stretch stretch;
+}
+
+QFrame#rightMiddleAlarmListPanel {
+border-image: url(":/image/功能.png") 12 12 12 12 stretch stretch;
+}
+
+QFrame#rightBottomPiePanel {
+border-image: url(":/image/功能.png") 12 12 12 12 stretch stretch;
+} */
+/* 标签统一样式 */
+QLabel {
+    color: #e5e7eb;
+}
+
+/* 标题和副标题 */
+QLabel#titleLabel {
+    color: #e5e7eb;
+}
+
+QLabel#subTitleLabel {
+    color: #9ca3af;
+}
+
+/* 预留按钮样式（中间底部操作区将来用） */
+
+
+
+QToolButton#LedToolButton,
+QToolButton#FanToolButton {
+    background: transparent;
+    border: none;
+    color: #e5e7eb;
+}
+
+
+
+/* 错误提示 */
+QLabel#errorLabel {
+    color: #f97373;
+    font-size: 9pt;
+}
+
+QLabel#qt_msgbox_label {
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* 提示内容字体：红色 */
+QLabel#qt_msgbox_text {
+    color: red;
+    font-size: 14px;
+}
+

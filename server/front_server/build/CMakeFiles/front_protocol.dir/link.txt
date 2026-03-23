@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfront_protocol.a  CMakeFiles/front_protocol.dir/src/protocol/protocol_codec.cpp.o CMakeFiles/front_protocol.dir/src/protocol/proto_ipc.cpp.o
+/usr/bin/ranlib libfront_protocol.a

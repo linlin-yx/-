@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfront_infra.a  CMakeFiles/front_infra.dir/src/app/front_config.cpp.o CMakeFiles/front_infra.dir/src/infra/front_rt_monitor.cpp.o CMakeFiles/front_infra.dir/src/infra/logger.cpp.o
+/usr/bin/ranlib libfront_infra.a

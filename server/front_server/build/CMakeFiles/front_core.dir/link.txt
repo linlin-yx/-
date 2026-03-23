@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfront_core.a  CMakeFiles/front_core.dir/src/core/connection_manager.cpp.o CMakeFiles/front_core.dir/src/core/wakeup_fd.cpp.o CMakeFiles/front_core.dir/src/core/timer_fd.cpp.o
+/usr/bin/ranlib libfront_core.a

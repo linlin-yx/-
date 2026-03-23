@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Picture/系统设置_背景图.jpg</file>
+        <file>Picture/临时占位图.jpg</file>
+    </qresource>
+</RCC>

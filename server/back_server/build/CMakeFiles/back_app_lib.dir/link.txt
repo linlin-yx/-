@@ -1,0 +1,2 @@
+/usr/bin/ar qc libback_app_lib.a  CMakeFiles/back_app_lib.dir/src/app/back_app.cpp.o
+/usr/bin/ranlib libback_app_lib.a
